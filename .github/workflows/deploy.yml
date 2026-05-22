@@ -1,4 +1,4 @@
-name: https://ruan-d-carvalho.github.io/portal-de-qualidade-alvorar/
+name: Deploy do Portal de Qualidade para o Pages
 
 on:
   push:
@@ -25,7 +25,8 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Configurar Node.js
-        uses: nodejs/setup-node@v4
+        # Correção aqui: alterado de 'nodejs/setup-node' para 'actions/setup-node'
+        uses: actions/setup-node@v4
         with:
           node-version: 20
           cache: 'npm'
