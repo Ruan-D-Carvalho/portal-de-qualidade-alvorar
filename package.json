@@ -1,5 +1,5 @@
 {
-  "homepage":"https://ruancesarcarvalho.github.io/portal_de_qualidade/",
+  "homepage": "https://Ruan-D-Carvalho.github.io/portal-de-qualidade-alvorar/",
   "name": "portal-vq",
   "private": true,
   "version": "0.0.0",
@@ -9,10 +9,11 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "predeploy":"npm run build",
-    "deploy":"gh-pages -d dist"
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.49.0",
     "d3": "^7.9.0",
     "lucide-react": "^0.563.0",
     "react": "^19.2.0",
